@@ -1,31 +1,27 @@
-# SafetyGame_Breach Scale
+# Breach Scale
 
-whimsical game ### 3. 📊 "How Many People?"
-**Game Title:** *Breach Scale*
+**▶ Play the game: https://breach-bigger-or-smaller.lovable.app**
 
-**Core Mechanic:**
-Players are shown a number (e.g., the number of people affected by the Carnival breach) and must guess whether it's *More or Less* than a series of pop culture comparisons. "More or less than the population of Chicago?" "More or less than Taylor Swift's Instagram followers?" Each correct answer builds a streak.
+News reports about data breaches often cite numbers in the millions, figures too
+large to picture. Breach Scale helps players understand the real scale of a breach
+by comparing it to things they already know.
 
-**Why It's Fun:**
-Pure trivia dopamine. No security knowledge required. The pop culture anchors make abstract numbers feel real and shareable. Works like a "Higher or Lower" mobile game.
+<img width="427" height="491" alt="image" src="https://github.com/user-attachments/assets/f45585aa-56c6-4b9b-94ad-baac85de2c60" />
 
-This project was built with [Lovable](https://lovable.dev).
+## How it works
+Players see the number of people affected by a real-world data breach, such as the
+Carnival breach, and decide whether it is **more or less** than a series of familiar
+comparisons: the population of Chicago, for example, or the number of followers on
+a celebrity's Instagram account. Each correct answer extends the player's streak.
 
-## Build with Lovable
+## Why I built it
+By anchoring abstract figures to familiar reference points, Breach Scale makes the impact of a
+breach concrete and memorable. It requires no prior security knowledge, which makes
+it an easy entry point for a general audience.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/7dc38a53-7486-4deb-93e9-bf5c88d1b93a).
+## Part of a larger series
+While at the National Cybersecurity Center, I created the Daily Challenges series:
+more than 80 games released each weekday over four months, each focused on a single,
+practical security skill.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+**Built with:** React, TypeScript, Tailwind CSS · prototyped with Lovable
