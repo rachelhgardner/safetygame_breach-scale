@@ -4,17 +4,19 @@ import { BreachScaleGame } from "@/components/BreachScaleGame";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Breach Scale — How big is 8 million, really?" },
+      { title: "Breach Scale — How big is 6 million, really?" },
       {
         name: "description",
         content:
-          "A whimsical higher-or-lower trivia game. Guess if the Carnival breach affected more or less people than pop-culture comparisons.",
+          "Six million people. One data breach. Play five rounds of Breach Scale and guess which real-world number is bigger.",
       },
-      { property: "og:title", content: "Breach Scale" },
+      { property: "og:title", content: "Breach Scale — How big is 6 million, really?" },
       {
         property: "og:description",
-        content: "Higher-or-lower trivia for data-breach numbers. Stack a streak.",
+        content: "Six million people. One data breach. Can you put that number in perspective? Play five rounds and share your score.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },

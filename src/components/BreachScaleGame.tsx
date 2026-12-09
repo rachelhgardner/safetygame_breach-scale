@@ -437,7 +437,7 @@ function GameOver({
   const [shared, setShared] = useState<"idle" | "copied" | "shared">("idle");
 
   async function handleShare() {
-    const text = `🎪 Breach Scale: ${score}/${total} — ${verdict.title}\n\n6,000,000 people had their data exposed in the Carnival breach. Can you out-guess me?`;
+    const text = `🎪 I scored ${score}/${total} on Breach Scale — ${verdict.title}\n\n${formatNumber(SEED.value)} people had their data exposed in the Carnival Cruise Line breach. Which real-world numbers are bigger? Take the five-round challenge and beat my score.`;
     const url = typeof window !== "undefined" ? window.location.href : "";
     try {
       if (typeof navigator !== "undefined" && "share" in navigator) {
